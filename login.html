@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Holy Grace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+
+    <div class="login-container">
+
+        <div class="login-info">
+            <h1>HOLY <span>GRACE.</span></h1>
+            <h2>Selamat Datang!</h2>
+            <p>Silakan login untuk melihat informasi portofolio saya.</p>
+
+            <img src="images/holy.jpeg" alt="Foto Profil">
+        </div>
+
+        <div class="login-form">
+            <h2>Halaman Login</h2>
+            <p>Masukkan username dan password Anda.</p>
+
+            <form onsubmit="login(event)">
+                <label>Username</label>
+                <input type="text" id="username" placeholder="Masukkan username" required>
+
+                <label>Password</label>
+                <input type="password" id="password" placeholder="Masukkan password" required>
+
+                <button type="submit">Login</button>
+            </form>
+
+            <div class="akun-demo">
+                <h3>Akun Demo</h3>
+                <p>Gunakan akun berikut untuk masuk:</p>
+
+                <div class="demo-item">
+                    <span>Username</span>
+                    <strong>holygrace</strong>
+                </div>
+
+                <div class="demo-item">
+                    <span>Password</span>
+                    <strong>12345</strong>
+                </div>
+            </div>
+
+            <a href="index.html" class="kembali">Kembali ke Beranda</a>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
